@@ -1,7 +1,12 @@
 swarm_r0.py v0.2.0 — arm A DAO open-swarm harness
-Copyright 2026 Rusty Williams McMurray / Soulshine (Tulsa, OK)
+Copyright (c) 2026 Soulshine. All rights reserved.
 
-Licensed under the Apache License, Version 2.0 (see LICENSE).
+Author: Rusty Williams McMurray. Authorship credit belongs to the author; all
+rights in the Licensed Work are held by Soulshine.
+
+Licensed under the Business Source License 1.1 (BUSL-1.1). See LICENSE.
+Change Date: 2030-12-25 (then Apache License, Version 2.0). Additional Use Grant: None.
+Copies published before 2026-12-25 remain available under Apache-2.0 as published.
 Authored under Soulshine. Released for review.
 
 The source/ directory includes the public arXiv:2611.03975v1 paper (PDF, text,

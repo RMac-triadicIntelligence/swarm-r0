@@ -6,7 +6,7 @@ STATE STAMP: SEED-v0.1 cdc788b1996bd923d48a034b28f58ee728ce10d82924724c722b2b7be
 
 At α = 10 the run should show lower FPR and comparable-or-higher TPR than at α = 1, per SEED §7. That holds in only 2 of 6 exp × byz pairs; see `RESULTS.md` and `outputs/matrix/r0_gate.json`. Per §7: stop and fix fidelity; make no downstream claims. Engineering validation passed: 120/120 runs replay, 35/35 selftest checks, 5/5 tamper cases detected. That is **engineering validation only**. It is not R0 and not evidence of paper fidelity. Wherever the word `pass` appears in `selftest.json` (`all_pass`), it refers to unit checks only.
 
-Published 2026-11-10 by Rusty Williams McMurray / Soulshine. Work date 2026-11-07. Licensed under Apache-2.0 (see `LICENSE` and `NOTICE`).
+Published 2026-11-10 by Rusty Williams McMurray / Soulshine. Work date 2026-11-07. Licensed under the Business Source License 1.1, licensor Soulshine (see `LICENSE` and `NOTICE`); copies published before 2026-12-25 remain available under Apache-2.0 as published.
 
 ## Provenance
 
